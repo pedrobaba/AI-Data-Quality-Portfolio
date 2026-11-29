@@ -16,10 +16,10 @@ The portfolio follows a daily learning workflow: study the topic, write structur
 
 | Item | Status |
 |---|---|
-| Day completed | 8 / 21 |
-| Current topic |  Introduction to Data Annotation and Guidelines |
+| Day completed | 10 / 21 |
+| Current topic |  Sentiment and Intent Annotation |
 | Latest assessment | 22/26 (84.6%) |
-| Next topic | Text Classification and Categorisation |
+| Next topic | Named Entity Recognition (NER) |
 | Programme status | In progress |
 
 ## Repository Structure
@@ -55,9 +55,9 @@ Daily workflow: **Learn → Notes → Practical Project → Journal → Resource
 | 06 | Human Feedback, Preference Ranking and RLHF | Completed |
 | 07 | AI Safety, Bias and Week 1 Assessment | Completed |
 | 08 | Introduction to Data Annotation and Guidelines | Completed |
-| 09 | Text Classification and Categorisation | Next |
-| 10 | Sentiment and Intent Annotation | Pending |
-| 11 | Named Entity Recognition (NER) | Pending |
+| 09 | Text Classification and Categorisation | Completed |
+| 10 | Sentiment and Intent Annotation | Completed |
+| 11 | Named Entity Recognition (NER) | Next |
 | 12 | Annotation Guidelines, Ambiguity and Edge Cases | Pending |
 | 13 | Gold Labels and Inter-Annotator Agreement | Pending |
 | 14 | Precision, Recall, F1 and Annotation Quality Audit | Pending |

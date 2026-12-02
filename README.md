@@ -16,10 +16,10 @@ The portfolio follows a daily learning workflow: study the topic, write structur
 
 | Item | Status |
 |---|---|
-| Day completed | 11 / 21 |
-| Current topic |  Named Entity Recognition (NER) |
+| Day completed | 12 / 21 |
+| Current topic |  Annotation Guidelines, Ambiguity and Edge Cases |
 | Latest assessment | 24/26 (92.3%) |
-| Next topic | Annotation Guidelines, Ambiguity and Edge Cases |
+| Next topic | Gold Labels and Inter-Annotator Agreement |
 | Programme status | In progress |
 
 ## Repository Structure
@@ -58,8 +58,8 @@ Daily workflow: **Learn → Notes → Practical Project → Journal → Resource
 | 09 | Text Classification and Categorisation | Completed |
 | 10 | Sentiment and Intent Annotation | Completed |
 | 11 | Named Entity Recognition (NER) | Completed |
-| 12 | Annotation Guidelines, Ambiguity and Edge Cases | Next |
-| 13 | Gold Labels and Inter-Annotator Agreement | Pending |
+| 12 | Annotation Guidelines, Ambiguity and Edge Cases | Completed |
+| 13 | Gold Labels and Inter-Annotator Agreement | Next |
 | 14 | Precision, Recall, F1 and Annotation Quality Audit | Pending |
 | 15 | Search Relevance Evaluation Fundamentals | Pending |
 | 16 | Search Intent and Query-Result Relevance | Pending |
